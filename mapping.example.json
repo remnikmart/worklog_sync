@@ -1,0 +1,27 @@
+{
+  "config": {
+    "daily_path": "C:\\Users\\<username>\\Documents\\daily",
+    "known_projects": ["CORE", "OPS", "FEAT", "FIX"],
+    "default_end_time": "19:00",
+    "default_last_duration_minutes": 60,
+    "clockify_key_file": "C:\\Users\\<username>\\Documents\\keys\\clockify_api.txt",
+    "clockify_client": "Acme Corp",
+    "jira_url": "https://<your-org>.atlassian.net/",
+    "jira_creds_file": "C:\\Users\\<username>\\Documents\\keys\\jira_creds.txt",
+    "utc_offset_hours": 1,
+    "required_hours": 8
+  },
+  "full": {
+    "day planning": "OPS-10 Day planning and time check",
+    "team sync":    "OPS-20 Team standup meeting"
+  },
+  "prefix": {
+    "admin": "OPS-10"
+  },
+  "skip": ["lunch", "break"],
+  "whats_done": {
+    "review":           "Code review",
+    "merge":            "Task merge",
+    "rebase and merge": "Rebase and merge"
+  }
+}
